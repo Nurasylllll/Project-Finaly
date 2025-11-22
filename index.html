@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurasyl CV</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        h1, h2, h3 {
+            margin-top: 40px;
+        }
+
+        img {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        table {
+            margin-top: 10px;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            padding: 8px 12px;
+            border: 1px solid black;
+        }
+
+        form input, select {
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 250px;
+        }
+
+        input[type="submit"] {
+            width: 120px;
+            cursor: pointer;
+        }
+
+
+        ul.city-menu {
+            list-style: none;
+            background: #333;
+            padding: 10px;
+        }
+
+        ul.city-menu li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        ul.city-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+
+        ul.city-menu a:hover {
+            background: yellow;
+            color: black;
+        }
+
+        .city {
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        #london { background: #d3e7ff; }
+        #paris { background: #ffe6f0; }
+        #oslo  { background: #e5ffe5; }
+        #tokyo { background: #fff4cc; }
+
+        
+        .google-center {
+            text-align: center;
+            margin-top: 150px;
+        }
+
+        .search-box {
+            width: 450px;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .btn {
+            margin: 20px 5px;
+            padding: 10px 20px;
+            background: #f2f2f2;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+
+    <h1>Task 1: My Personal Data (CV)</h1>
+
+    <p><b>Full Name:</b> Nurasyl Bolatuly</p>
+    <p><b>Department:</b> Business School</p>
+    <p><b>Speciality:</b> Finance</p>
+
+    <p><b>Hobby:</b></p>
+    <ul>
+        <li>Drawing</li>
+        <li>Driving</li>
+        <li>Swimming</li>
+        <li>Origami</li>
+    </ul>
+
+    <b>Languages:</b>
+    <table>
+        <tr>
+            <th>Language</th>
+            <th>Level</th>
+        </tr>
+        <tr><td>Kazakh</td><td>C1</td></tr>
+        <tr><td>Russian</td><td>B2</td></tr>
+        <tr><td>English</td><td>A2</td></tr>
+        <tr><td>Turkish</td><td>A1</td></tr>
+    </table>
+
+    <br>
+    <img src="img.html.png" alt="My Photo" width="200">
+
+    <hr>
+
+    
+
+    <h1>Task 2: Registration Form</h1>
+
+    <form>
+
+        <p><b>Name:</b></p>
+        <input type="text" placeholder="Enter your name">
+
+        <p><b>Password:</b></p>
+        <input type="password" placeholder="Enter password">
+
+        <p><b>Gender:</b></p>
+        <label><input type="radio" name="gender" value="male"> Male</label><br>
+        <label><input type="radio" name="gender" value="female"> Female</label><br>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+
+        <p><b>Country:</b></p>
+        <select name="country">
+            <option>Kazakhstan</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Turkey</option>
+            <option>Germany</option>
+        </select>
+
+        <p><b>Upload File:</b></p>
+        <input type="file">
+
+        <br><br>
+        <input type="submit" value="Send">
+    </form>
+
+    <hr>
+
+    
+
+    <h1>Task 3: Horizontal City Menu</h1>
+
+    <ul class="city-menu">
+        <li><a href="#london">London</a></li>
+        <li><a href="#paris">Paris</a></li>
+        <li><a href="#oslo">Oslo</a></li>
+        <li><a href="#tokyo">Tokyo</a></li>
+    </ul>
+
+    <div id="london" class="city">
+        <h3>London</h3>
+        <p>London is the capital city of the United Kingdom.</p>
+    </div>
+
+    <div id="paris" class="city">
+        <h3>Paris</h3>
+        <p>Paris is known as the City of Love.</p>
+    </div>
+
+    <div id="oslo" class="city">
+        <h3>Oslo</h3>
+        <p>Oslo is the capital of Norway.</p>
+    </div>
+
+    <div id="tokyo" class="city">
+        <h3>Tokyo</h3>
+        <p>Tokyo is the capital of Japan.</p>
+    </div>
+
+    <hr>
+
+    
+
+    <h1>Task 4: Google Homepage Clone</h1>
+
+    <div class="google-center">
+        <img 
+            src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_160x56dp.png"
+            width="300"
+            alt="Google Logo"
+        >
+
+        <br><br>
+
+        <input type="text" class="search-box">
+
+        <br>
+
+        <button class="btn">Google Search</button>
+        <button class="btn">I'm Feeling Lucky</button>
+    </div>
+
+</body>
+</html>

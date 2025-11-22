@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cities Menu</title>
+
+    <style>
+        ul {
+            list-style: none;
+            background: #333;
+            padding: 10px;
+        }
+        li {
+            display: inline;
+            margin-right: 20px;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+        a:hover {
+            background: yellow;
+            color: black;
+        }
+        .city {
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        #london { background: #d3e7ff; }
+        #paris { background: #ffe6f0; }
+        #oslo  { background: #e5ffe5; }
+        #tokyo { background: #fff4cc; }
+    </style>
+</head>
+
+<body>
+
+    <h1>World Cities</h1>
+
+    <ul>
+        <li><a href="#london">London</a></li>
+        <li><a href="#paris">Paris</a></li>
+        <li><a href="#oslo">Oslo</a></li>
+        <li><a href="#tokyo">Tokyo</a></li>
+    </ul>
+
+    <div id="london" class="city">
+        <h3>London</h3>
+        <p>London is the capital city of the United Kingdom.</p>
+    </div>
+
+    <div id="paris" class="city">
+        <h3>Paris</h3>
+        <p>Paris is known as the City of Love.</p>
+    </div>
+
+    <div id="oslo" class="city">
+        <h3>Oslo</h3>
+        <p>Oslo is the capital of Norway.</p>
+    </div>
+
+    <div id="tokyo" class="city">
+        <h3>Tokyo</h3>
+        <p>Tokyo is the capital of Japan.</p>
+    </div>
+
+</body>
+</html>
